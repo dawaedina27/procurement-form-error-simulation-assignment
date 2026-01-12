@@ -1,0 +1,21 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+}
+
+input,
+select {
+    display: block;
+    margin-bottom: 10px;
+    padding: 6px;
+}
+
+.error {
+    color: red;
+    font-size: 14px;
+}
+
+#procurmentForm{
+    display: flex;
+    flex-direction: column;
+}

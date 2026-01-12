@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Procurement Form</title>
+
+    <link rel="stylesheet" href="procurement-form.css"> 
+
+</head>
+<body>
+
+<h2>Procurement Request Form</h2>
+
+<form id="procurementForm">
+    <label>Requester Name</label>
+    <input type="text" id="requester">
+    <span class="error" id="errRequester"></span>
+
+    <label>Department</label>
+    <input type="text" id="department">
+
+    <label>Item Description</label>
+    <input type="text" id="item">
+
+    <label>Quantity</label>
+    <input type="number" id="quantity">
+    <span class="error" id="errQuantity"></span>
+
+    <label>Unit Price</label>
+    <input type="text" id="price">
+    <span class="error" id="errPrice"></span>
+
+    <label>Supplier Name</label>
+    <input type="text" id="supplier">
+    <span class="error" id="errSupplier"></span>
+
+    <label>Procurement Date</label>
+    <input type="date" id="date">
+    <span class="error" id="errDate"></span>
+
+    <label>Approval Status</label>
+    <select id="status">
+        <option value="Pending">Pending</option>
+        <option value="Approved">Approved</option>
+    </select>
+
+    <label>Total Amount</label>
+    <input type="text" id="total" readonly>
+
+    <button type="submit">Submit</button>
+</form>
+
+<script src="procurement-form-with-errors.js"></script>
+</body>
+</html>
